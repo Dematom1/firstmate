@@ -1,0 +1,11 @@
+1..9
+ok - a home without config/dibs-scopes spawns without ever calling dibs
+ok - the exec owner keeps spaces, quotes, $, backticks, and newlines in the state path literal
+ok - real dibs spawn: the agent starts with DIBS_TASK and DIBS_SCOPE, and a time-bound scope refuses the spawn
+ok - a home without dibs neither starts, releases, nor ends a scope
+ok - Treehouse status failures refuse pool slots but not plain worktrees
+ok - with dibs scopes off, only the read-only scope probe runs
+ok - missing jq is harmless with scopes off and refuses teardown for an existing scope
+ok - teardown refuses while dibs retains a scope member or cannot read the scope, and never releases the task worktree
+ok - real dibs: scope start, worktree adoption, relaunch rejoin, two-phase teardown, and time-bound refusal
+FM_TEST_COMPLETE
